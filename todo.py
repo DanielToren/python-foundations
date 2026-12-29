@@ -1,4 +1,3 @@
-tasks = []
 def add_task(tasks):
     task = input("What is the task? ")
     tasks.append(task)
@@ -10,7 +9,18 @@ def remove_task(tasks):
     if 1 <= number <= len(tasks):
         tasks.pop(number - 1)
     else:
-        print("Invalid task number.")            
+        print("Invalid task number.")
+def save_tasks(tasks):
+    with open("tasks.txt", "w") as file:
+        for task in tasks:
+            file.write(task + "\n")  
+def load_tasks():
+    try:
+        with open("tasks.txt", "r") as file:
+            return [line.strip() for line in file]
+    except FileNotFoundError:
+        return []  
+tasks = load_tasks()        
 while True:
     print("1. Add task")
     print("2. View tasks")
@@ -19,10 +29,13 @@ while True:
     choice = input("Choose an option: ")
     if choice == "1":
         add_task(tasks)
+        save_tasks(tasks)
     elif choice == "2":
         view_tasks(tasks)
+        save_tasks(tasks)
     elif choice == "3":
         remove_task(tasks)
+        save_tasks(tasks)
     elif choice == "4":
         break
     else:
