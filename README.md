@@ -7,3 +7,9 @@ My 26-week Python + AI Engineer journey, starting 27/12/2026.
 - 'currency.py' - converts shekels to dollars
 - 'guess.py' - number guessing game
 - 'word_counter.py' - counts words and characters
+## Day 2
+- 'calculator.py' - four operations, loop, error handling
+## Day 3
+- 'todo.py' - task list saved to a file
+## Day 4
+- 'expenses.py' - expense tracker by category, saved as JSON
