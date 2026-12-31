@@ -15,3 +15,8 @@ Every program here was written, run, and tested by me.
 ## Day 4
 - 'expenses.py' - expense tracker by category, saved as JSON
 - 'weather.py' - live weather in Tel Aviv from a real API
+## Day 5
+- 'ask.py' - AI chatbot with conversation memory, powered by the Gemini API
+
+# What I have learned so far:
+Variables, input/output, conditions, loops, functions, lists, dictionaries, file handling, JSON, HTTPS requests, API keys with .env, calling an LLM API, conversation history, and Git/GitHub.
